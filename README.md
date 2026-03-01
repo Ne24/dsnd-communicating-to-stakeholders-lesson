@@ -28,6 +28,11 @@ The full set of files related to this course are owned by Udacity, so they are n
 
 There are 3 notebooks available here to showcase work related to the above questions.  Each of the notebooks is exploratory in searching through the data pertaining to the questions showcased by the notebook title.  Markdown cells were used to assist in walking through the thought process for individual steps.  
 
++ BootcampStats.ipynb - shows interesting stats regarding attendees of a bootcamp 
++ HowToBreakIntoTheField.ipynb - shows the best way to break into the field for a non-coder suggested by those in the field
++ Salary_ML.ipynb - Model that predicts salary  based on some variables
++ Salary.py - Machine Learning model
+
 There is an additional `.py` file that runs the necessary code to obtain the final model used to predict salary.
 
 ## Results<a name="results"></a>
