@@ -31,7 +31,7 @@ There are 3 notebooks available here to showcase work related to the above quest
 + BootcampStats.ipynb - shows interesting stats regarding attendees of a bootcamp 
 + HowToBreakIntoTheField.ipynb - shows the best way to break into the field for a non-coder suggested by those in the field
 + Salary_ML.ipynb - Model that predicts salary  based on some variables
-+ Salary.py - Machine Learning model
++ Salary.py - Machine Learning model to predict salary
 
 There is an additional `.py` file that runs the necessary code to obtain the final model used to predict salary.
 
